@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "763952039220",
+    "project_id": "daily-planner-app-e387e",
+    "storage_bucket": "daily-planner-app-e387e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:763952039220:android:c0fa8c4cda8f1d1a25d161",
+        "android_client_info": {
+          "package_name": "com.dynamixwave.dailyplanner"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC7tpilxwBCU3O6IK7HRkmyrzLTUgp5mP4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

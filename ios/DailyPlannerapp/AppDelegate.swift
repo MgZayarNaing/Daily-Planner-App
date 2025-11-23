@@ -24,7 +24,7 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
     window = UIWindow(frame: UIScreen.main.bounds)
 
     factory.startReactNative(
-      withModuleName: "Daily",
+      withModuleName: "Daily Planner app",
       in: window,
       launchOptions: launchOptions
     )

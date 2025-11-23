@@ -1,4 +1,4 @@
-package com.daily
+package com.dynamixwave.dailyplanner
 
 import android.app.Application
 import com.facebook.react.PackageList
